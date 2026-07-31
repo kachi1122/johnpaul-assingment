@@ -1,0 +1,1 @@
+print("johnpaul","nigeria","python",sep=",")
